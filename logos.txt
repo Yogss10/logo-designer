@@ -1,0 +1,48 @@
+# Logo data file for the logo designer
+#
+# logo <name>                 starts a logo
+# polygon <colour>            starts a filled polygon (colour name or #hex)
+# x,y x,y                     a straight edge (2 points)
+# x,y x,y x,y x,y             a cubic Bezier edge (4 control points)
+#                             edges of a polygon run end-to-start in order
+# transform translate dx dy | rotate degrees | scale sx sy | shear shx shy | reflect x|y
+# end                         ends the logo
+
+logo Alliance Healthcare
+polygon #B39245
+-92.1,71.74 -36.32,81.6 -18.2,117.8 -9.2,159.68
+-9.2,159.68 -9.2,71.74
+-9.2,71.74 -92.1,71.74
+polygon #24316A
+0,0 0,87.6
+0,87.6 81.94,87.6
+81.94,87.6 9,72 5.06,15.4 0,0
+transform rotate 45
+end
+
+logo Farrer Park Hospital
+polygon #A6192E
+-131.4,-44.8 -130.2,30.4 -93.4,77.2 -95.2,27.6
+-95.2,27.6 -94.6,70 -119.8,24 -131.4,-44.8
+polygon #A6192E
+-143.6,20 -121.6,27.86 -68.2,11.12 -100.08,3.7
+-100.08,3.7 -75.5,13.28 -128.4,20.32 -143.6,20
+transform shear 0.5 0
+end
+
+logo NUHS
+polygon #E31E24
+125.28,144.68 160.12,124.64 155.04,143.52 150.4,89.6
+150.4,89.6 115.88,109.04 129.12,85.88 125.28,144.68
+polygon #1F9AD6
+82,90.64 112.24,67.52 139.84,81.76 149.2,84.48
+149.2,84.48 109.2,107.04 117.68,94.8 82,90.64
+polygon #1F9AD6
+165.08,108.4 131.92,100.24 115.04,104.92 156.68,86.68
+156.68,86.68 202.8,92.8 212.4,88.8 165.08,108.4
+polygon #F07A22
+126.6,55 168.92,25.6 150.4,43.2 154.4,82
+154.4,82 109.36,110 129.72,84.24 126.6,55
+transform scale 1.5 0.75
+transform reflect y
+end

@@ -1,0 +1,10 @@
+__pycache__/
+*.pyc
+.DS_Store
+.idea/
+.vscode/
+.venv/
+
+# PNGs exported while using the program (the README images in docs/ are kept)
+*.png
+!docs/*.png
